@@ -1,4 +1,4 @@
-# AGENTS.md — baxyz `.dev`
+# AGENTS.md — baxyz `kyber`
 
 This repository is the **shared workspace** for baxyz personal projects. Every baxyz repository
 inherits these rules; per-repo `AGENTS.md` files only add project-specific details.
@@ -27,7 +27,7 @@ This repository contains **no product runtime code** — it is configuration and
 ### Project structure
 
 ```
-.dev/
+kyber/
 ├── .devcontainer/
 │   └── devcontainer.json       # Cross-repo dev environment (org-workspace clones siblings)
 ├── .vscode/
@@ -41,14 +41,14 @@ This repository contains **no product runtime code** — it is configuration and
 ## Workspace structure
 
 All repositories are cloned as siblings under `/workspaces/` by the `org-workspace` devcontainer
-feature (`.devcontainer/devcontainer.json`) — only `.dev` itself is bind-mounted from the host.
+feature (`.devcontainer/devcontainer.json`) — only `kyber` itself is bind-mounted from the host.
 This is what makes the devcontainer work identically on a local checkout (Docker Desktop/WSL2)
 and on GitHub Codespaces, which only ever checks out the one repo you launch the codespace from.
 `baxyz.code-workspace` is kept up to date by the same feature.
 
 | Path | Repo | Purpose |
 | --- | --- | --- |
-| `/workspaces/.dev` | `baxyz/.dev` | Orchestration workspace + unified DevContainer + canonical agent rules |
+| `/workspaces/kyber` | `baxyz/kyber` | Orchestration workspace + unified DevContainer + canonical agent rules |
 | `/workspaces/.github` | `baxyz/.github` | Workspace-wide GitHub config (community files, templates) |
 | `/workspaces/baxyz.github.io` | `baxyz/baxyz.github.io` | GitHub Pages site |
 | `/workspaces/gnome-extensions` | `baxyz/gnome-extensions` | Monorepo for GNOME Shell extensions |
@@ -98,7 +98,7 @@ the user when you are done so they can end it early (`lar bao-grant baxyz --revo
 - Treat this repository as configuration/documentation only — no product runtime code, packages,
   or build outputs.
 - Do not duplicate per-repo agent rules — they live in each repo's own `AGENTS.md`.
-- Add future repositories as siblings of `.dev/`, not nested inside it. Nothing to update by hand
+- Add future repositories as siblings of `kyber/`, not nested inside it. Nothing to update by hand
   for the devcontainer: `org-workspace` discovers the org repos and keeps `baxyz.code-workspace`
   up to date.
 
@@ -180,7 +180,7 @@ file/tooling *shape* below (`CLAUDE.md`, `scopes.json`, `commit-convention.json`
 `.claude/commands/commit.md`) is ported from
 [helpers4/.dev](https://github.com/helpers4/.dev)'s canonical setup. Deltas from that
 shape:
-- **Default license is AGPL-3.0-only** — `.dev`, `.github`, `gnome-extensions`, and
+- **Default license is AGPL-3.0-only** — `kyber`, `.github`, `gnome-extensions`, and
   `baxyz.github.io` all use it; `mozlz4` and `sqlite-reader` are the deliberate exceptions, kept
   LGPL-3.0-or-later since they're small libraries meant to be embedded/imported freely. Any new
   repo defaults to AGPL-3.0-only unless there's a specific reason to relax it, as for the two
