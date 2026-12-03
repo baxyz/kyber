@@ -10,13 +10,13 @@ feature (not host bind-mounted — that's what makes the devcontainer work on Gi
 well as local Docker Desktop/WSL2), and open together in `baxyz.code-workspace`. The clones live in
 a named Docker volume, so a plain "Rebuild Container" keeps uncommitted/unpushed work; only a full
 teardown (`docker volume rm`, deleted Codespace) resets them to a fresh clone of `origin/main`.
-`.dev` itself is the one repo that's genuinely host bind-mounted, so it's unaffected either way.
+`kyber` itself is the one repo that's genuinely host bind-mounted, so it's unaffected either way.
 **This is a safety net, not a substitute for pushing** — commit and push before anything that
 could destroy the underlying Docker volumes.
 
 | Path | Repo | Role |
 | ---- | ---- | ---- |
-| `/workspaces/.dev` | `.dev` | Orchestration workspace + unified DevContainer + canonical agent rules |
+| `/workspaces/kyber` | `kyber` | Orchestration workspace + unified DevContainer + canonical agent rules |
 | `/workspaces/.github` | `.github` | Workspace-wide GitHub config (community files, templates) |
 | `/workspaces/baxyz.github.io` | `baxyz.github.io` | GitHub Pages site |
 | `/workspaces/gnome-extensions` | `gnome-extensions` | Monorepo for GNOME Shell extensions |
@@ -26,7 +26,7 @@ could destroy the underlying Docker volumes.
 ## Common gotchas
 
 **Commit scopes**: always read `scopes.json` at the active repo root before choosing a scope.
-Never invent a scope that isn't listed. Full type→emoji mapping: `/workspaces/.dev/commit-convention.json`.
+Never invent a scope that isn't listed. Full type→emoji mapping: `/workspaces/kyber/commit-convention.json`.
 Use `/commit` (Claude Code slash command) to auto-generate a message from staged changes.
 
 **License header**: default is AGPL-3.0-only, but `mozlz4` and `sqlite-reader` are the deliberate

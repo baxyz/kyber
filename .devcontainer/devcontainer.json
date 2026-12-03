@@ -8,8 +8,8 @@
   //
   // The baxyz repos are cloned by the org-workspace feature into /workspaces/<name>
   // (named Docker volume), identically on GitHub Codespaces and local Docker.
-  "workspaceFolder": "/workspaces/.dev",
-  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/.dev,type=bind,consistency=cached",
+  "workspaceFolder": "/workspaces/kyber",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/kyber,type=bind,consistency=cached",
   "mounts": [],
   // Dev servers of the site repos (Astro, VitePress): servers must listen on 0.0.0.0 (--host)
   // so these forwarded ports are reachable from the host browser.
