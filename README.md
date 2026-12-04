@@ -19,7 +19,6 @@ Dev workspace orchestrator for the baxyz personal GitHub account.
 mkdir baxyz && cd baxyz
 gh repo clone baxyz/kyber
 gh repo clone baxyz/.github
-gh repo clone baxyz/baxyz.github.io
 gh repo clone baxyz/gnome-extensions
 gh repo clone baxyz/mozlz4
 gh repo clone baxyz/sqlite-reader

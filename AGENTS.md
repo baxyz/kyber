@@ -50,10 +50,12 @@ and on GitHub Codespaces, which only ever checks out the one repo you launch the
 | --- | --- | --- |
 | `/workspaces/kyber` | `baxyz/kyber` | Orchestration workspace + unified DevContainer + canonical agent rules |
 | `/workspaces/.github` | `baxyz/.github` | Workspace-wide GitHub config (community files, templates) |
-| `/workspaces/baxyz.github.io` | `baxyz/baxyz.github.io` | GitHub Pages site |
 | `/workspaces/gnome-extensions` | `baxyz/gnome-extensions` | Monorepo for GNOME Shell extensions |
 | `/workspaces/mozlz4` | `baxyz/mozlz4` | Encode/decode Mozilla's mozLz40 (Firefox/Zen Browser) format |
 | `/workspaces/sqlite-reader` | `baxyz/sqlite-reader` | Read-only SQLite3 binary parser |
+
+Every other non-archived baxyz repo (forks included) is cloned the same way; `baxyz.code-workspace`
+lists them all.
 
 ## Devcontainer — available tools
 
@@ -180,8 +182,8 @@ file/tooling *shape* below (`CLAUDE.md`, `scopes.json`, `commit-convention.json`
 `.claude/commands/commit.md`) is ported from
 [helpers4/.dev](https://github.com/helpers4/.dev)'s canonical setup. Deltas from that
 shape:
-- **Default license is AGPL-3.0-only** — `kyber`, `.github`, `gnome-extensions`, and
-  `baxyz.github.io` all use it; `mozlz4` and `sqlite-reader` are the deliberate exceptions, kept
+- **Default license is AGPL-3.0-only** — `kyber`, `.github` and `gnome-extensions` all use
+  it; `mozlz4` and `sqlite-reader` are the deliberate exceptions, kept
   LGPL-3.0-or-later since they're small libraries meant to be embedded/imported freely. Any new
   repo defaults to AGPL-3.0-only unless there's a specific reason to relax it, as for the two
   libraries above.
