@@ -11,6 +11,16 @@
   "workspaceFolder": "/workspaces/kyber",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/kyber,type=bind,consistency=cached",
   "mounts": [],
+  // No SSH key in the container (commit signing goes through the host): kyber's own remote is
+  // SSH (set on the host), so rewrite GitHub SSH URLs to HTTPS and authenticate every repo with
+  // GH_TOKEN through gh. Container-only: the host's git config is untouched.
+  "containerEnv": {
+    "GIT_CONFIG_COUNT": "2",
+    "GIT_CONFIG_KEY_0": "url.https://github.com/.insteadOf",
+    "GIT_CONFIG_VALUE_0": "git@github.com:",
+    "GIT_CONFIG_KEY_1": "credential.https://github.com.helper",
+    "GIT_CONFIG_VALUE_1": "!gh auth git-credential"
+  },
   // Dev servers of the site repos (Astro, VitePress): servers must listen on 0.0.0.0 (--host)
   // so these forwarded ports are reachable from the host browser.
   "forwardPorts": [
