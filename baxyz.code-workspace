@@ -79,6 +79,18 @@
 		{
 			"name": "🌍 pigeonnier",
 			"path": "../pigeonnier"
+		},
+		{
+			"name": "🔒 galgo",
+			"path": "../galgo"
+		},
+		{
+			"name": "🔒 holocron",
+			"path": "../holocron"
+		},
+		{
+			"name": "🔀 manycore-dashboard",
+			"path": "../manycore-dashboard"
 		}
 	],
 	"settings": {
