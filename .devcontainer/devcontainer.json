@@ -63,6 +63,8 @@
     "ghcr.io/devcontainers/features/git-lfs:1": {},
     "ghcr.io/helpers4/devcontainer/git-absorb:1": {},
     "ghcr.io/helpers4/devcontainer/essential-dev:1": {},
+    // Poppler CLI tools (pdftotext, pdftoppm, pdfinfo…) to read PDFs from the shell.
+    "ghcr.io/devcontainers-extra/features/poppler-utils-apt-get:1": {},
     "ghcr.io/helpers4/devcontainer/github-dev:1": {},
     "ghcr.io/helpers4/devcontainer/auto-header:1": {
       "projectName": "baxyz",

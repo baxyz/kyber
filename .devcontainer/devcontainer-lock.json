@@ -1,5 +1,10 @@
 {
   "features": {
+    "ghcr.io/devcontainers-extra/features/poppler-utils-apt-get:1": {
+      "version": "1.0.1",
+      "resolved": "ghcr.io/devcontainers-extra/features/poppler-utils-apt-get@sha256:f286f09c72ccc041373a7fe6f5c7105e07dac6c3ac181ff00860baa4f9705d27",
+      "integrity": "sha256:f286f09c72ccc041373a7fe6f5c7105e07dac6c3ac181ff00860baa4f9705d27"
+    },
     "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
       "version": "1.11.0",
       "resolved": "ghcr.io/devcontainers/features/docker-outside-of-docker@sha256:7e91ad401969374e320343c36866565260db6a579acec214df46e9682b4b3a52",
